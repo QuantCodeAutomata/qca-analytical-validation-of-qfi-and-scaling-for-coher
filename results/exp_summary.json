@@ -1,0 +1,52 @@
+{
+  "exp2": {
+    "m3": {
+      "fit_a": 0.0752,
+      "fit_b": 0.1359,
+      "max_beta_alpha10": 1.6121,
+      "max_beta_alpha40": 1.7893
+    },
+    "m4": {
+      "fit_a": 0.0385,
+      "fit_b": 0.1458,
+      "max_beta_alpha10": 1.5215,
+      "max_beta_alpha40": 1.6049
+    }
+  },
+  "exp3": {
+    "phase_m3_k4": {
+      "R_mean": 0.8181,
+      "R_min": 0.3694
+    },
+    "phase_m4_k6": {
+      "R_mean": 0.8671,
+      "R_min": 0.6636
+    },
+    "ms_m3_k6": {
+      "R_mean": 1.0,
+      "R_min": 1.0
+    },
+    "ms_m4_k8": {
+      "R_mean": 1.0,
+      "R_min": 1.0
+    }
+  },
+  "exp4": {
+    "phase_m3_dephasing_sc": {
+      "n=0.5": 0.076283,
+      "n=1.0": 0.078967
+    },
+    "phase_m3_damping_sc": {
+      "n=0.5": 0.581563,
+      "n=1.0": 0.50557
+    },
+    "phase_m4_dephasing_sc": {
+      "n=0.5": 0.079229,
+      "n=1.0": 0.079811
+    },
+    "phase_m4_damping_sc": {
+      "n=0.5": 3.888586,
+      "n=1.0": 0.483442
+    }
+  }
+}
